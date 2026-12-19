@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="296" viewBox="0 0 1060 296">
+<title>ResNet18 迁移学习流程</title>
+<rect width="1060" height="296" rx="18" fill="#f4f8f5"/>
+<rect x="186" y="22" width="624" height="252" rx="16" fill="#d9eee5"/>
+<rect x="826" y="22" width="214" height="252" rx="16" fill="#fceacf"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#103f35">
+<g font-size="21" font-weight="bold">
+<text x="94" y="62">输入图像</text><text x="498" y="62">冻结 ResNet18 骨干网络</text><text x="933" y="62" fill="#84400a">训练分类层</text>
+</g>
+<g stroke="#66867b" stroke-width="3" fill="none">
+<path d="M149 140h47m-9 -7l9 7 -9 7"/><path d="M335 140h47m-9 -7l9 7 -9 7"/><path d="M613 140h47m-9 -7l9 7 -9 7"/><path d="M789 140h47m-9 -7l9 7 -9 7"/>
+</g>
+<rect x="45" y="91" width="98" height="98" rx="12" fill="#144f41"/>
+<path d="M70 166Q51 120 125 105Q130 175 70 166" fill="#8ce2a7"/>
+<path d="M61 176L115 117M80 157L78 136M90 147L111 145" stroke="#144f41" fill="none" stroke-width="4"/>
+<rect x="209" y="100" width="122" height="80" rx="10" fill="white"/>
+<rect x="671" y="100" width="114" height="80" rx="10" fill="white"/>
+<g font-size="18"><text x="270" y="133">卷积与</text><text x="270" y="158">最大池化</text><text x="728" y="133">全局平均</text><text x="728" y="158">池化</text></g>
+<rect x="395" y="89" width="49" height="102" rx="6" fill="#33795e"/><text x="420" y="146" font-size="17" fill="white">64</text><rect x="450" y="98" width="49" height="84" rx="6" fill="#236a52"/><text x="475" y="146" font-size="17" fill="white">128</text><rect x="505" y="107" width="49" height="66" rx="6" fill="#13573f"/><text x="530" y="146" font-size="17" fill="white">256</text><rect x="560" y="116" width="49" height="48" rx="6" fill="#0b493a"/><text x="585" y="146" font-size="17" fill="white">512</text>
+<rect x="854" y="100" width="158" height="80" rx="10" fill="#974809"/>
+<text x="933" y="134" fill="white" font-size="19">全连接层</text><text x="933" y="161" fill="white" font-size="18">512 → 38</text>
+<g font-size="17"><text x="94" y="231">224 × 224</text><text x="270" y="231">提取局部特征</text><text x="502" y="231">四组残差块的通道数</text><text x="728" y="231">512 维特征</text><text x="933" y="231" fill="#84400a">19,494 个可训练参数</text></g>
+</g></svg>
