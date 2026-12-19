@@ -1,0 +1,27 @@
+# 保留原始数据目录，忽略原图和划分后的数据
+/dataset/*
+!/dataset/raw/
+/dataset/raw/*
+!/dataset/raw/.gitkeep
+
+# 本地预测样本与额外训练权重
+/images/test.jpg
+/checkpoints/*
+!/checkpoints/best_model.pth
+
+# Python 和虚拟环境
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# 编辑器和系统文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
