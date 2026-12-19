@@ -27,7 +27,7 @@
 
 第二张图片中，正确类别「番茄早疫病」仅获得 1.12% 的分数。Softmax 分数未经置信度校准，不能直接当作诊断正确的概率。
 
-截图来自本项目的 Streamlit 界面。两张叶片原图来自 [PlantVillage](https://github.com/spMohanty/PlantVillage-Dataset)，按下文划分后，可在 `dataset/test/Tomato___Early_blight/` 中按文件名前缀 `011aa278` 和 `00c5c908` 查找。
+截图来自本项目的 Streamlit 界面。两张叶片原图来自 [PlantVillage](https://github.com/spMohanty/PlantVillage-Dataset)，可直接下载[正确案例](images/tomato_early_blight.jpg)和[误判案例](images/tomato_misclassified.jpg)复现结果。
 
 ## 快速开始
 
@@ -56,7 +56,25 @@ python -m streamlit run app.py
 
 打开终端显示的本地地址。在「叶片识别」页上传 JPG、JPEG 或 PNG 图片，在「模型评估」页查看训练曲线、混淆矩阵和分类报告。
 
-命令行支持传入自己的图片路径，例如 `python predict.py "images/test.jpg"`。省略参数时读取 [config.py](config.py) 中的 `IMAGE`。仓库不包含示例照片。
+### 试用示例图片
+
+[images 目录](images/)提供 6 张测试图片。点击缩略图查看原图，也可以在网页中上传这些文件。下表标注的是真实类别。
+
+| 健康苹果叶 | 玉米普通锈病 | 葡萄黑腐病 |
+| :---: | :---: | :---: |
+| [![健康苹果叶](images/apple_healthy.jpg)](images/apple_healthy.jpg) | [![玉米普通锈病](images/corn_rust.jpg)](images/corn_rust.jpg) | [![葡萄黑腐病](images/grape_black_rot.jpg)](images/grape_black_rot.jpg) |
+| **马铃薯晚疫病** | **番茄早疫病 · 正确案例** | **番茄早疫病 · 误判案例** |
+| [![马铃薯晚疫病](images/potato_late_blight.jpg)](images/potato_late_blight.jpg) | [![番茄早疫病正确案例](images/tomato_early_blight.jpg)](images/tomato_early_blight.jpg) | [![番茄早疫病误判案例](images/tomato_misclassified.jpg)](images/tomato_misclassified.jpg) |
+
+在项目根目录任选一条命令查看前五名预测结果。
+
+```bash
+python predict.py
+python predict.py images/corn_rust.jpg
+python predict.py images/tomato_misclassified.jpg
+```
+
+不传路径时，程序优先读取 `images/test.jpg`，该文件不存在时使用 `images/tomato_early_blight.jpg`。也可以传入自己的照片路径。图片来源、原始文件名和许可见[样例说明](images/README.md)。
 
 ### 离线自检与权重
 

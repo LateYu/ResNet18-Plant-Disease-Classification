@@ -27,7 +27,9 @@ if __name__ == '__main__':
     import argparse
 
     parser = argparse.ArgumentParser(description='预测单张叶片图片的前五个类别')
-    parser.add_argument('image', nargs='?', default=IMAGE, help='图片路径，默认 images/test.jpg')
+    default_image = IMAGE if IMAGE.is_file() else IMAGE.with_name('tomato_early_blight.jpg')
+    parser.add_argument('image', nargs='?', default=default_image,
+                        help='默认读取 images/test.jpg，文件不存在时使用番茄早疫病样例')
     args = parser.parse_args()
     model, classes = load_model()
     with Image.open(args.image) as image:
