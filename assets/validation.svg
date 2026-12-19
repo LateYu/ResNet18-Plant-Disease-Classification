@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 228" width="1020" height="228" role="img" aria-label="PlantVillage 测试准确率 96.69%，验证准确率在第九轮达到峰值">
+<rect width="1020" height="228" rx="18" fill="#083e35"/>
+<g font-family="Arial, sans-serif" fill="#f1fff8">
+<text x="40" y="48" font-size="19" letter-spacing="2" fill="#ade8cd">RESNET18  /  PLANTVILLAGE</text>
+<text x="36" y="135" font-weight="bold" font-size="82">96.69%</text>
+<text x="40" y="188" font-size="21">测试准确率　·　5,266 / 5,446 张</text>
+<text x="540" y="35" font-size="18">验证准确率</text>
+<text x="966" y="35" font-size="18" text-anchor="end" fill="#ffe092">第 9 轮最高 96.94%</text>
+<path stroke="#49766b" d="M540 62H963 M540 99H963 M540 135H963 M540 172H963"/>
+<g font-size="15" fill="#b5d5c9" text-anchor="end"><text x="529" y="68">97%</text><text x="529" y="104">96%</text><text x="529" y="140">95%</text><text x="529" y="177">94%</text></g>
+<polyline points="540,152.8 587,115.1 634,86.2 681,80.1 728,80.1 775,85.5 822,72.7 869,74.1 916,64.7 963,76.8" fill="none" stroke="#72e7af" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="916" cy="64.7" r="7" fill="#ffe092"/>
+<g font-size="15" text-anchor="middle" fill="#b5d5c9"><text x="540" y="199">1</text><text x="587" y="199">2</text><text x="634" y="199">3</text><text x="681" y="199">4</text><text x="728" y="199">5</text><text x="775" y="199">6</text><text x="822" y="199">7</text><text x="869" y="199">8</text><text x="916" y="199">9</text><text x="963" y="199">10</text></g></g></svg>
