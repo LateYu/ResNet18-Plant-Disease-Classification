@@ -22,8 +22,14 @@ def predict(image, model, classes):
     scores, indices = probabilities.topk(min(5, len(classes)))
     return [(classes[i], float(s)) for s, i in zip(scores.cpu(), indices.cpu().tolist())]
 
+
 if __name__ == '__main__':
+    import argparse
+
+    parser = argparse.ArgumentParser(description='预测单张叶片图片的前五个类别')
+    parser.add_argument('image', nargs='?', default=IMAGE, help='图片路径，默认 images/test.jpg')
+    args = parser.parse_args()
     model, classes = load_model()
-    with Image.open(IMAGE) as image:
+    with Image.open(args.image) as image:
         for name, score in predict(image, model, classes):
             print(f'{name}: {score:.2%}')
